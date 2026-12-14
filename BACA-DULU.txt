@@ -1,0 +1,22 @@
+NORTHWIND - Frozen Signal (Unity WebGL) - SIAP DEPLOY VERCEL
+=============================================================
+PENTING: ZIP versi sebelumnya TIDAK akan jalan kalau langsung
+di-upload, karena file .gz Unity butuh header Content-Encoding: gzip.
+Paket ini sudah saya betulkan: ada vercel.json yang mengatur header
+itu, dan index.html ada di root (bukan di dalam folder lagi).
+
+CARA DEPLOY (Vercel):
+1. Extract ZIP ini.
+2. Upload SEMUA isinya ke root repo GitHub (index.html, vercel.json,
+   folder Build, folder TemplateData). Jangan upload folder pembungkusnya.
+3. Di Vercel: Add New Project -> import repo itu.
+   Framework Preset: Other. Build Command: kosongkan. Output: kosongkan.
+4. Deploy. Buka URL-nya di HP, tunggu loading Unity selesai.
+
+CATATAN:
+- GitHub Pages TIDAK bisa untuk paket ini (tidak mendukung header
+  khusus). Pakai Vercel.
+- Ukuran download total +-9,5 MB (sudah terkompres gzip).
+- Ini build Unity pertama: tampilan di HP belum terverifikasi.
+  Kalau ada yang aneh (tangan/bot/tombol), screenshot saja,
+  nanti saya perbaiki di proyek Unity-nya lalu build ulang.
